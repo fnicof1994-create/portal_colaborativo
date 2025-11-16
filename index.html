@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Imperia SCM – Portal Colaborativo de Embarques</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">
+        <div class="logo__icon">I</div>
+        <div class="logo__text">
+          <div class="logo__title">Imperia SCM</div>
+          <div class="logo__subtitle">
+            Portal colaborativo de embarques · Demo ejecutiva
+          </div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#hero" class="nav__link">Inicio</a>
+        <a href="#problema" class="nav__link">Problema</a>
+        <a href="#solucion" class="nav__link">Solución</a>
+        <a href="#demo" class="nav__link">Demo</a>
+        <a href="#impacto" class="nav__link">Impacto</a>
+        <a href="#roadmap" class="nav__link">Roadmap</a>
+        <a href="#stakeholders" class="nav__link">Stakeholders</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero__left">
+          <div class="chip chip--primary">
+            <span>📦 Logística internacional</span>
+            <span>Visibilidad end-to-end</span>
+          </div>
+          <h1 class="hero__title">
+            Imperia SCM – Portal colaborativo de embarques
+          </h1>
+          <p class="hero__subtitle">
+            Plataforma colaborativa que integra
+            <strong>freight forwarders, navieras y transitarias</strong> con sus
+            clientes para ofrecer <strong>visibilidad en tiempo real</strong> de
+            los embarques, sus documentos y sus costes.
+          </p>
+
+          <div class="hero__grid">
+            <article class="card card--soft">
+              <h3 class="card__eyebrow">Situación actual</h3>
+              <p class="card__body">
+                Comunicación fragmentada basada en emails y excels. Los clientes
+                dependen de llamadas y correos para conocer el estado de sus
+                embarques.
+              </p>
+            </article>
+
+            <article class="card card--soft">
+              <h3 class="card__eyebrow">Propuesta Imperia SCM</h3>
+              <p class="card__body">
+                Un portal único y colaborativo que centraliza estado de
+                embarques, documentos clave, alertas e indicadores críticos para
+                toda la cadena logística.
+              </p>
+            </article>
+          </div>
+
+          <div class="hero__actions">
+            <button class="btn btn--primary" id="btn-ver-demo">
+              <span>▶</span> Ver demo conceptual de flujo
+            </button>
+            <button
+              class="btn btn--ghost"
+              data-scroll="#demo"
+              type="button"
+            >
+              Probar demo interactiva
+            </button>
+          </div>
+
+          <div class="hero__meta">
+            <span>⏱ MVP en 12–16 semanas</span>
+            <span>🌍 Comercio exterior & supply chain</span>
+            <span>👥 Clientes y proveedores logísticos integrados</span>
+          </div>
+        </div>
+
+        <aside class="hero__right">
+          <header class="hero-panel__header">
+            <h2 class="hero-panel__title">Resumen ejecutivo</h2>
+            <p class="hero-panel__subtitle">
+              Impacto esperado en operación, servicio al cliente y visibilidad
+              end-to-end.
+            </p>
+          </header>
+
+          <div class="kpi-grid">
+            <div class="kpi">
+              <div class="kpi__label">Tiempo en seguimiento</div>
+              <div class="kpi__value">-25–35%</div>
+              <div class="kpi__note">Menos correos y llamadas</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi__label">Errores de comunicación</div>
+              <div class="kpi__value">-30–40%</div>
+              <div class="kpi__note">Fuente única de verdad</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi__label">Eficiencia E2E</div>
+              <div class="kpi__value">+15–25%</div>
+              <div class="kpi__note">Gestión integrada de embarques</div>
+            </div>
+          </div>
+
+          <div class="mini-chart">
+            <div class="mini-chart__header">
+              <span>Evolución de visibilidad operacional</span>
+              <span>Actual · Piloto · Objetivo</span>
+            </div>
+            <div class="mini-chart__bars">
+              <div class="mini-chart__bar" style="height: 40%"></div>
+              <div class="mini-chart__bar" style="height: 65%"></div>
+              <div class="mini-chart__bar" style="height: 90%"></div>
+            </div>
+            <div class="mini-chart__legend">
+              <span>Fragmentada</span>
+              <span>Piloto</span>
+              <span>Extendida</span>
+            </div>
+          </div>
+
+          <div class="chip chip--dark">
+            ✅ Datos centralizados · 🔔 Alertas proactivas · 📊 Métricas accionables
+          </div>
+        </aside>
+      </section>
+
+      <!-- PROBLEMA -->
+      <section class="section" id="problema">
+        <h2 class="section__title">Contexto y problema</h2>
+        <p class="section__subtitle">
+          Retos actuales en la gestión de embarques internacionales y en la
+          coordinación entre actores de la cadena.
+        </p>
+        <div class="grid grid--2">
+          <article class="box">
+            <h3 class="box__title">Dolores actuales</h3>
+            <ul class="list">
+              <li>
+                Comunicación entre freight forwarders, clientes, operaciones y
+                finanzas basada en emails y archivos sueltos.
+              </li>
+              <li>
+                Dependencia del equipo operativo para conocer estado de
+                embarques (pick up, aduana, tránsito, ETA, ETD).
+              </li>
+              <li>
+                Información dispersa en sistemas, excels y cadenas de correo,
+                sin una fuente única y confiable.
+              </li>
+              <li>
+                Sin vista consolidada y en tiempo real de la situación de la
+                carga ni de incidencias críticas.
+              </li>
+              <li>
+                Dificultad para analizar costes, volúmenes, lead times, retrasos
+                y cumplimiento de SLA.
+              </li>
+            </ul>
+          </article>
+
+          <article class="box" id="solucion">
+            <h3 class="box__title">Respuesta de Imperia SCM</h3>
+            <ul class="list">
+              <li>
+                Plataforma única que conecta freight forwarders, navieras y
+                transitarias con sus clientes.
+              </li>
+              <li>
+                Tracking en tiempo real de hitos: pick up, tránsitos, aduana,
+                ETA, ETD, rutas, modos de transporte e incoterms.
+              </li>
+              <li>
+                Gestión documental colaborativa (BL, facturas, packing list,
+                certificados), con trazabilidad de cambios.
+              </li>
+              <li>
+                Sistema de alertas configurable por tipo de evento, cliente,
+                lane o proveedor.
+              </li>
+              <li>
+                Analítica de costes, volúmenes, tiempos totales de entrega y
+                performance por proveedor y ruta.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- DEMO INTERACTIVA -->
+      <section class="section" id="demo">
+        <h2 class="section__title">Demo interactiva de Imperia SCM</h2>
+        <p class="section__subtitle">
+          Simulación simplificada: carga y consulta de embarques, histórico y
+          visualización de métricas clave.
+        </p>
+
+        <div class="tabs">
+          <button class="tabs__button tabs__button--active" data-tab="create">
+            Carga y consulta de embarques
+          </button>
+          <button class="tabs__button" data-tab="history">
+            Histórico de embarques
+          </button>
+          <button class="tabs__button" data-tab="metrics">
+            Métricas y KPIs
+          </button>
+        </div>
+
+        <!-- PANEL: CREATE / LIST -->
+        <div class="tab-panel tab-panel--active" data-panel="create">
+          <div class="grid grid--2">
+            <!-- FORM -->
+            <article class="box">
+              <h3 class="box__title">Registrar embarque (demo)</h3>
+              <form id="shipment-form" class="form">
+                <div class="form__row">
+                  <div class="form__field">
+                    <label for="ship-id">Nº embarque</label>
+                    <input
+                      id="ship-id"
+                      name="shipId"
+                      type="text"
+                      required
+                      placeholder="IMP-2025-001"
+                    />
+                  </div>
+                  <div class="form__field">
+                    <label for="ship-client">Cliente</label>
+                    <input
+                      id="ship-client"
+                      name="client"
+                      type="text"
+                      required
+                      placeholder="Cliente Demo"
+                    />
+                  </div>
+                </div>
+                <div class="form__row">
+                  <div class="form__field">
+                    <label for="ship-origin">Origen</label>
+                    <input
+                      id="ship-origin"
+                      name="origin"
+                      type="text"
+                      required
+                      placeholder="Shanghai, CN"
+                    />
+                  </div>
+                  <div class="form__field">
+                    <label for="ship-destination">Destino</label>
+                    <input
+                      id="ship-destination"
+                      name="destination"
+                      type="text"
+                      required
+                      placeholder="Barcelona, ES"
+                    />
+                  </div>
+                </div>
+                <div class="form__row">
+                  <div class="form__field">
+                    <label for="ship-mode">Modo de transporte</label>
+                    <select id="ship-mode" name="mode">
+                      <option value="Marítimo">Marítimo</option>
+                      <option value="Aéreo">Aéreo</option>
+                      <option value="Terrestre">Terrestre</option>
+                    </select>
+                  </div>
+                  <div class="form__field">
+                    <label for="ship-incoterm">Incoterm</label>
+                    <select id="ship-incoterm" name="incoterm">
+                      <option value="FOB">FOB</option>
+                      <option value="CIF">CIF</option>
+                      <option value="DAP">DAP</option>
+                      <option value="EXW">EXW</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form__row">
+                  <div class="form__field">
+                    <label for="ship-etd">ETD</label>
+                    <input id="ship-etd" name="etd" type="date" required />
+                  </div>
+                  <div class="form__field">
+                    <label for="ship-eta">ETA</label>
+                    <input id="ship-eta" name="eta" type="date" required />
+                  </div>
+                </div>
+                <div class="form__row">
+                  <div class="form__field">
+                    <label for="ship-cost">Coste estimado (USD)</label>
+                    <input
+                      id="ship-cost"
+                      name="cost"
+                      type="number"
+                      min="0"
+                      step="0.01"
+                      placeholder="3500"
+                    />
+                  </div>
+                  <div class="form__field">
+                    <label for="ship-status">Estado</label>
+                    <select id="ship-status" name="status">
+                      <option value="Planificado">Planificado</option>
+                      <option value="En tránsito">En tránsito</option>
+                      <option value="En aduana">En aduana</option>
+                      <option value="Entregado">Entregado</option>
+                    </select>
+                  </div>
+                </div>
+                <button class="btn btn--primary" type="submit">
+                  + Añadir embarque a la demo
+                </button>
+              </form>
+            </article>
+
+            <!-- FILTERS + TABLE -->
+            <article class="box">
+              <div class="box__header">
+                <h3 class="box__title">Embarques registrados (demo)</h3>
+                <div class="filters">
+                  <div class="filters__item">
+                    <label for="filter-status">Estado</label>
+                    <select id="filter-status">
+                      <option value="all">Todos</option>
+                      <option value="Planificado">Planificado</option>
+                      <option value="En tránsito">En tránsito</option>
+                      <option value="En aduana">En aduana</option>
+                      <option value="Entregado">Entregado</option>
+                    </select>
+                  </div>
+                  <div class="filters__item">
+                    <label for="filter-search">Buscar</label>
+                    <input
+                      id="filter-search"
+                      type="text"
+                      placeholder="Nº embarque o cliente"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="table-wrapper">
+                <table class="table" id="shipments-table">
+                  <thead>
+                    <tr>
+                      <th>Nº</th>
+                      <th>Cliente</th>
+                      <th>Origen</th>
+                      <th>Destino</th>
+                      <th>Estado</th>
+                      <th>ETA</th>
+                      <th>Modo</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- Filas generadas por JS -->
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- PANEL: HISTORY -->
+        <div class="tab-panel" data-panel="history">
+          <article class="box">
+            <h3 class="box__title">Histórico de embarques entregados (demo)</h3>
+            <p class="box__subtitle">
+              Vista filtrada a embarques en estado <strong>Entregado</strong>.
+            </p>
+            <div class="table-wrapper">
+              <table class="table" id="history-table">
+                <thead>
+                  <tr>
+                    <th>Nº</th>
+                    <th>Cliente</th>
+                    <th>Origen</th>
+                    <th>Destino</th>
+                    <th>ETA</th>
+                    <th>Días tránsito</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <!-- Filas generadas por JS -->
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+
+        <!-- PANEL: METRICS -->
+        <div class="tab-panel" data-panel="metrics">
+          <article class="box">
+            <h3 class="box__title">Métricas y KPIs (sobre datos de demo)</h3>
+            <p class="box__subtitle">
+              Cálculo automático sobre los embarques cargados en esta simulación.
+            </p>
+            <div class="kpi-grid kpi-grid--wide" id="metrics-cards">
+              <!-- Métricas generadas por JS -->
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- IMPACTO -->
+      <section class="section" id="impacto">
+        <h2 class="section__title">Impacto esperado en el negocio</h2>
+        <p class="section__subtitle">
+          Beneficios concretos en operación, experiencia de cliente y gestión de
+          costes.
+        </p>
+        <div class="grid grid--2">
+          <article class="box">
+            <ul class="list">
+              <li>
+                Mejora de la comunicación entre todos los actores de la cadena
+                logística internacional.
+              </li>
+              <li>
+                Independencia del cliente para consultar estado de embarques sin
+                depender de correos y llamadas.
+              </li>
+              <li>
+                Reducción de cuellos de botella informativos y visibilidad
+                temprana de incidencias.
+              </li>
+              <li>
+                Información en tiempo real, centralizada y confiable para
+                operación y dirección.
+              </li>
+              <li>
+                Métricas claras para optimizar costes, tiempos de tránsito y
+                niveles de servicio.
+              </li>
+            </ul>
+          </article>
+          <article class="box">
+            <h3 class="box__title">Resumen de KPIs objetivos</h3>
+            <ul class="list list--compact">
+              <li>Ahorro de tiempo en consultas y seguimiento: 25–35%.</li>
+              <li>Reducción de errores de comunicación: 30–40%.</li>
+              <li>Mejora de eficiencia en la gestión end-to-end: 15–25%.</li>
+              <li>Reducción de retrasos no detectados a tiempo: 20–30%.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ROADMAP -->
+      <section class="section" id="roadmap">
+        <h2 class="section__title">Roadmap de implementación</h2>
+        <p class="section__subtitle">
+          Enfoque por fases para minimizar riesgos y mostrar valor de forma
+          temprana.
+        </p>
+        <article class="box">
+          <ol class="roadmap">
+            <li class="roadmap__item">
+              <div class="roadmap__title">
+                Fase 1 (Semanas 1–3) · Descubrimiento y diseño funcional
+                detallado
+              </div>
+              <div class="roadmap__badge">Casos de uso & KPIs</div>
+              <p class="roadmap__text">
+                Alineamiento con negocio, definición de flujos de embarque,
+                modelo de datos y KPIs principales.
+              </p>
+            </li>
+            <li class="roadmap__item">
+              <div class="roadmap__title">
+                Fase 2 (Semanas 4–8) · Desarrollo del MVP
+              </div>
+              <div class="roadmap__badge">Tracking & alertas</div>
+              <p class="roadmap__text">
+                Tracking básico, alta de embarques, primeras alertas y módulo
+                documental inicial.
+              </p>
+            </li>
+            <li class="roadmap__item">
+              <div class="roadmap__title">
+                Fase 3 (Semanas 9–11) · Piloto controlado
+              </div>
+              <div class="roadmap__badge">Clientes clave</div>
+              <p class="roadmap__text">
+                Piloto con clientes y proveedores seleccionados, recogida de
+                feedback y ajustes UX/funcionales.
+              </p>
+            </li>
+            <li class="roadmap__item">
+              <div class="roadmap__title">
+                Fase 4 (Semanas 12–16) · Despliegue y ampliación de métricas
+              </div>
+              <div class="roadmap__badge">Escalado</div>
+              <p class="roadmap__text">
+                Despliegue a más clientes y lanes prioritarios, ampliación de
+                reportes y cuadros de mando.
+              </p>
+            </li>
+          </ol>
+        </article>
+      </section>
+
+      <!-- STAKEHOLDERS -->
+      <section class="section" id="stakeholders">
+        <h2 class="section__title">Equipo y stakeholders clave</h2>
+        <p class="section__subtitle">
+          Patrocinio, ownership y actores que garantizan el éxito del portal
+          Imperia SCM.
+        </p>
+        <div class="grid grid--3">
+          <article class="stakeholder">
+            <h3 class="stakeholder__name">
+              Dirección de Logística / Supply Chain
+            </h3>
+            <div class="stakeholder__role">Sponsor & visión estratégica</div>
+            <p class="stakeholder__text">
+              Asegura alineamiento con la estrategia global y prioriza el
+              roadmap.
+            </p>
+          </article>
+          <article class="stakeholder">
+            <h3 class="stakeholder__name">
+              Operaciones de Comercio Exterior
+            </h3>
+            <div class="stakeholder__role">Dueños del proceso operativo</div>
+            <p class="stakeholder__text">
+              Define flujos diarios y valida que el portal resuelva sus
+              necesidades.
+            </p>
+          </article>
+          <article class="stakeholder">
+            <h3 class="stakeholder__name">Clientes clave</h3>
+            <div class="stakeholder__role">Usuarios principales</div>
+            <p class="stakeholder__text">
+              Validan usabilidad y nivel de visibilidad requerido.
+            </p>
+          </article>
+          <article class="stakeholder">
+            <h3 class="stakeholder__name">
+              Freight forwarders / Navieras / Transitarías
+            </h3>
+            <div class="stakeholder__role">Proveedores logísticos</div>
+            <p class="stakeholder__text">
+              Alimentan datos de tracking y documentación en tiempo real.
+            </p>
+          </article>
+          <article class="stakeholder">
+            <h3 class="stakeholder__name">Área de IT / Sistemas</h3>
+            <div class="stakeholder__role">Arquitectura & seguridad</div>
+            <p class="stakeholder__text">
+              Define integraciones, seguridad y escalabilidad de la solución.
+            </p>
+          </article>
+          <article class="stakeholder">
+            <h3 class="stakeholder__name">Finanzas / Controlling</h3>
+            <div class="stakeholder__role">Costes & performance</div>
+            <p class="stakeholder__text">
+              Explota métricas de coste y servicio para decisiones de
+              optimización.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <span>Imperia SCM · Demo interna para dirección</span>
+      <span>Contenido y cifras ajustables según feedback</span>
+    </footer>
+  </div>
+
+  <!-- MODAL DEMO CONCEPTUAL -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal">
+      <header class="modal__header">
+        <h3 class="modal__title">Demo conceptual · Flujo típico de embarque</h3>
+        <button class="modal__close" id="modal-close" type="button">×</button>
+      </header>
+      <div class="modal__body">
+        <p>
+          A nivel conceptual, así funcionaría Imperia SCM en el día a día para
+          un embarque internacional:
+        </p>
+        <ul class="list list--compact" style="margin-top: 8px">
+          <li>
+            <strong>1. Creación del embarque:</strong> alta con datos básicos,
+            incoterms y documentos iniciales.
+          </li>
+          <li>
+            <strong>2. Actualización de hitos:</strong> el sistema recibe
+            actualizaciones (pick up, salida, llegada, aduana) y actualiza el
+            estado en tiempo real.
+          </li>
+          <li>
+            <strong>3. Portal cliente:</strong> los clientes consultan estado,
+            documentos y alertas sin depender de correos.
+          </li>
+          <li>
+            <strong>4. Gestión documental colaborativa:</strong> carga,
+            revisión, comentarios y versiones controladas.
+          </li>
+          <li>
+            <strong>5. Alertas proactivas:</strong> retrasos, incidencias o
+            cambios críticos disparan notificaciones automáticas.
+          </li>
+          <li>
+            <strong>6. Métricas y reporting:</strong> dashboards de costes,
+            volúmenes, lead times y service level.
+          </li>
+        </ul>
+      </div>
+      <footer class="modal__footer">
+        <button class="btn btn--ghost" id="modal-close-2" type="button">
+          Cerrar
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
